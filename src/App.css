@@ -1,0 +1,37 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.game-area {
+  width: 200px;
+  height: 200px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.game-area.idle {
+  background-color: gray;
+}
+
+.game-area.ready {
+  background: green;
+}
+
+.game-area.waiting {
+  background: white;
+  color: black;
+}
+
+.game-area.tooEarly {
+  background: red;
+}
+
+.game-area.result {
+  border: 2px solid gray;
+}
